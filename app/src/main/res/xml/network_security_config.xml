@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- PosePad TV communicates strictly over raw TCP sockets (ADB) to RFC1918 LAN devices.
+         Block accidental cleartext HTTP traffic at the platform level as defense-in-depth. -->
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>
