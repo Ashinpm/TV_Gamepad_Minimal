@@ -79,6 +79,7 @@ Enable Classic TCP port 5555 on TV
 1. enable develoeper option on TV
 2. Eable Usb Debugging 
 3. connect to TV using a PC via USB and once RUN. below command it stays until the TV reboots
-   ```bash
-.adb tcpip 5555
+```bash
+adb tcpip 5555
 ```
+
