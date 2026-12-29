@@ -72,3 +72,13 @@ app/src/main/java/com/posepad/tv/
 ```bash
 ./gradlew testDebugUnitTest
 ```
+
+### Testing The App
+in AdbCLient.kt the app rejects Android 11+ TLS Wireless debugging ports. So just turning on wireless debugging on target TV and giving port may not work.
+Enable Classic TCP port 5555 on TV 
+1. enable develoeper option on TV
+2. Eable Usb Debugging 
+3. connect to TV using a PC via USB and once RUN. below command it stays until the TV reboots
+   ```bash
+.adb tcpip 5555
+```
